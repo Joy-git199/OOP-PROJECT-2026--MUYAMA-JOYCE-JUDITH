@@ -1,4 +1,4 @@
-# Atelier Bistro — Restaurant Ordering System
+#Restaurant Ordering System
 
 **Makerere University | CSC 1102: Structured Programming and Object-Oriented Programming**  
 **Practical Exam Project (Python 3)**
